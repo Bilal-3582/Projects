@@ -58,5 +58,5 @@ The portal is a record/workflow tool. It does not automatically configure FortiG
 
 ## Dashboard Preview
 
-![Dashboard](screenshot_1)
-![Dashboard](screenshot_2)
+![LoginScreen](screenshot_1.png)
+![Dashboard](screenshot_2.png)
