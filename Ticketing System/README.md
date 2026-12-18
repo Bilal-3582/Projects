@@ -55,3 +55,8 @@ The portal is a record/workflow tool. It does not automatically configure FortiG
 - All displayed timestamps are UTC. Ticket IDs are generated automatically. Export CSV downloads the current records including decisions and implementation notes.
 - Stop the app with Ctrl+C. For persistent hosting, configure a supervised service under a dedicated low-privilege user.
 - To run automated workflow tests: `py -3 test_workflow.py` or `python3 test_workflow.py`; they use a temporary database, not production data.
+
+## Dashboard Preview
+
+![Dashboard](screenshot_1)
+![Dashboard](screenshot_2)
